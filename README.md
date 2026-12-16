@@ -1,11 +1,52 @@
-<div align="center">
+# SportTeam
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+An offline-first Android application built with Kotlin and Jetpack Compose for managing youth **track & field (athletics)** groups (~50+ athletes) in a simple, informal way.
 
-  <h1>Built with AI Studio</h2>
+## Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Parent Liaison & Athlete Roster**: Designed for club administrators handling parent communications — prioritize guardian name, phone/WhatsApp, email, home address, federation card ID, age group, active status, and subtle collapsible notes.
+- **Quick Open-Standard CSV Import**: Bulk-import a ~50-athlete roster (including monthly fee and certificate expiry date) from any standard UTF-8 `.csv` file (comma, semicolon, or tab delimited — no proprietary formats), complete with a downloadable `.csv` template and duplicate detection.
+- **Annual Medical Certificates with Photos**: Track issue and expiry dates, get in-app alerts for missing, expired, or soon-to-expire (<30 days) certificates, and capture certificate photos via Camera or Android Photo Picker with full-screen zoom.
+- **Monthly Fees & Club Expenses**: Generate monthly fee records for active athletes, track payment status/method/receipt notes, send pre-filled WhatsApp reminders to parents, and log club expenses.
+- **Trainings & Attendance**: Optional lightweight attendance tracking with roll-call search and age-group filters.
+- **Strict In-App Reminders (Zero System Permissions)**: All alerts appear inside the app when opened — no background push permission (`POST_NOTIFICATIONS`) required.
+- **Multi-Page A4 PDF Reports**: Export and share multi-page A4 PDF documents sized for 50+ athletes (Roster & Certificates, Monthly Fees, Attendance).
+- **Self-Contained Backup & Restore**: Export all database tables and certificate photos to a single open `.json` file before upgrading APKs or switching phones, plus a one-tap reset to clear sample data.
+- **100% Offline & Multi-Language**: Room SQLite local storage with automatic support for English (`en`), Italian (`it`), French (`fr`), Spanish (`es`), German (`de`), and Simplified Chinese (`zh-rCN`).
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Tech Stack
 
-</div>
+- **Language**: Kotlin
+- **UI**: Jetpack Compose + Material Design 3
+- **Database**: Room + KSP
+- **Images**: Coil + Android Photo Picker (`PickVisualMedia`) & `TakePicture` via `FileProvider`
+- **PDF**: Native `android.graphics.pdf.PdfDocument`
+
+## Building an APK
+
+### Option 1: GitHub Actions (Recommended)
+
+This repository includes `.github/workflows/build-apk.yml`, which automatically generates a debug keystore, runs unit tests, builds `app-debug.apk`, and uploads it as a downloadable workflow artifact on every push or manual dispatch.
+
+### Option 2: Local Gradle Build
+
+1. Clone the repository and generate a `debug.keystore` in the project root (if not present):
+
+   ```bash
+   keytool -genkey -v -keystore debug.keystore \
+     -storepass android -alias androiddebugkey -keypass android \
+     -keyalg RSA -keysize 2048 -validity 10000 \
+     -dname "CN=Android Debug,O=Android,C=US"
+   ```
+
+2. Build the debug APK:
+
+   ```bash
+   ./gradlew assembleDebug
+   ```
+
+   The APK will be generated at `app/build/outputs/apk/debug/app-debug.apk`.
+
+## License
+
+This project is licensed under the **GNU General Public License v3.0 (GPLv3)** — see the [LICENSE](LICENSE) file for details.

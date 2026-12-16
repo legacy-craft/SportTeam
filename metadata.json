@@ -1,0 +1,6 @@
+{
+  "name": "SportTeam",
+  "description": "Offline-first Android app for youth track & field athletics clubs: athlete roster, training attendance, monthly fees, medical certificates with photos, multi-page PDF reports, and full backup/restore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

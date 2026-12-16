@@ -1,0 +1,263 @@
+<resources>
+    <string name="app_name">SportTeam</string>
+    <string name="app_subtitle">家长联系 · 体检证明与月费管理</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_dashboard">首页</string>
+    <string name="nav_athletes">队员</string>
+    <string name="nav_trainings">训练</string>
+    <string name="nav_payments">费用</string>
+    <string name="nav_backup">备份</string>
+    <string name="cd_notifications">通知提醒</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_overview">俱乐部概览</string>
+    <string name="kpi_active_athletes">在训队员</string>
+    <string name="kpi_trainings">训练课次</string>
+    <string name="kpi_expired_certs">过期/缺失证明</string>
+    <string name="kpi_unpaid_fees">待缴月费</string>
+    <string name="quick_actions">快捷操作</string>
+    <string name="btn_new_training">新建训练</string>
+    <string name="btn_new_athlete">添加队员</string>
+    <string name="notification_center">提醒与待办</string>
+    <string name="alerts_count">%1$d 条提醒</string>
+    <string name="all_clear_title">一切正常！</string>
+    <string name="all_clear_desc">暂无过期体检证明，本月月费均已缴清。</string>
+    <string name="tips_title">家长沟通与行政管理贴士</string>
+    <string name="tips_body">• 家长联系：一键发送预设的月费或体检到期 WhatsApp 提醒消息。\n• 体检证明照片：从相册上传或直接拍摄纸质年度体检证明。\n• 快速录入：支持通过开放标准的 .csv 文件批量导入名单，更新 APK 前请导出 .json 备份。</string>
+
+    <!-- Alerts -->
+    <string name="alert_cert_missing_title">缺少体检证明</string>
+    <string name="alert_cert_missing_desc">%1$s 尚未上传年度体育体检证明。</string>
+    <string name="alert_urgent">紧急</string>
+    <string name="alert_cert_expired_title">体检证明已过期！</string>
+    <string name="alert_cert_expired_desc">%1$s 的体检证明已于 %2$s 过期，需尽快更新。</string>
+    <string name="alert_expired_on">已于 %1$s 过期</string>
+    <string name="alert_cert_expiring_title">体检证明即将到期（%1$d 天）</string>
+    <string name="alert_cert_expiring_desc">%1$s：将于 %2$s 到期，请安排复查。</string>
+    <string name="alert_expires_on">%1$s 到期</string>
+    <string name="alert_unpaid_title">%1$s 月费待缴</string>
+    <string name="alert_unpaid_desc">%1$s：本月费用 %2$s 尚未缴纳。</string>
+    <string name="alert_training_today_title">今日有训练！</string>
+    <string name="alert_training_upcoming_title">近期训练（%1$s）</string>
+    <string name="alert_training_desc">%1$s · %2$s · %3$s。</string>
+    <string name="btn_whatsapp_remind">WhatsApp 提醒</string>
+    <string name="btn_take_attendance">开始点名</string>
+    <string name="btn_go_to_fees">查看费用</string>
+    <string name="btn_view_athlete">查看队员</string>
+
+    <!-- WhatsApp Pre-filled Messages -->
+    <string name="wa_cert_expired_msg">您好！%1$s 的年度体育体检证明已过期，请尽快安排复检更新，以便安全参加训练和比赛。谢谢！（SportTeam）</string>
+    <string name="wa_cert_expiring_msg">您好！温馨提示：%1$s 的体育体检证明即将到期（%2$s），请提前预约体检。谢谢！（SportTeam）</string>
+    <string name="wa_fee_msg">您好！温馨提示 %2$s 的 %3$s 月费（%1$s）尚未缴纳，感谢您的配合！（SportTeam）</string>
+    <string name="wa_general_msg">您好！我是 SportTeam 教练，关于 %1$s 的事宜与您联系。</string>
+
+    <!-- Athletes Screen -->
+    <string name="search_athletes_hint">搜索姓名、家长、参赛证号...</string>
+    <string name="cd_clear">清除</string>
+    <string name="btn_pdf">PDF</string>
+    <string name="filter_all">全部 (%1$d)</string>
+    <string name="filter_cert_ok">证明有效</string>
+    <string name="filter_cert_expiring">即将到期(&lt;30天)</string>
+    <string name="filter_cert_expired">已过期/缺失</string>
+    <string name="filter_cat_all">全部分组</string>
+    <string name="empty_athletes">暂无队员档案</string>
+    <string name="empty_athletes_filtered">没有符合筛选条件的队员</string>
+    <string name="cd_add_athlete">添加队员</string>
+    <string name="cert_missing">缺少证明</string>
+    <string name="cert_expired">已过期 (%1$s)</string>
+    <string name="cert_expiring">%1$s 到期</string>
+    <string name="cert_valid">有效期至 %1$s</string>
+    <string name="cert_photo_attached">已附照片</string>
+    <string name="inactive_badge">停训</string>
+    <string name="cd_call">拨打电话</string>
+    <string name="cd_whatsapp">WhatsApp</string>
+    <string name="cd_email">发送邮件</string>
+
+    <!-- Athlete Detail Dialog -->
+    <string name="dialog_new_athlete">新建队员</string>
+    <string name="dialog_edit_athlete_sub">队员档案与体检证明</string>
+    <string name="dialog_new_athlete_sub">填写基本资料</string>
+    <string name="tab_profile">基本资料</string>
+    <string name="tab_medical_cert">体检证明</string>
+    <string name="field_first_name">名 *</string>
+    <string name="field_last_name">姓 *</string>
+    <string name="field_category">组别（如 U10, U12）</string>
+    <string name="field_specialty">主项（如 短跑, 跳远, 投掷）</string>
+    <string name="field_birth_date">出生日期 (dd/mm/yyyy)</string>
+    <string name="field_membership_id">会员/注册证号</string>
+    <string name="field_address">家庭住址</string>
+    <string name="field_phone">队员电话</string>
+    <string name="field_email">电子邮箱</string>
+    <string name="parent_section_title">家长 / 监护人联系方式</string>
+    <string name="field_parent_name">家长姓名</string>
+    <string name="field_parent_phone">家长电话（WhatsApp / 紧急联系）</string>
+    <string name="field_monthly_fee">每月会费</string>
+    <string name="field_active_status">在训队员</string>
+    <string name="field_active_desc">自动包含在训练点名和月费生成中</string>
+    <string name="field_notes">备注（过敏史、服装尺码等）</string>
+    <string name="cert_section_title">年度体育体检证明</string>
+    <string name="cert_section_desc">有效期 1 年。系统将在到期前 30 天自动发出提醒。</string>
+    <string name="field_issue_date">签发日期 (dd/mm/yyyy)</string>
+    <string name="field_expiry_date">到期日期 *</string>
+    <string name="field_doctor">医生 / 运动医学中心</string>
+    <string name="field_cert_notes">证明类型（竞技类 / 非竞技类）</string>
+    <string name="cert_photo_title">体检证明照片</string>
+    <string name="btn_take_photo">拍照</string>
+    <string name="btn_pick_gallery">相册</string>
+    <string name="btn_remove_photo">移除照片</string>
+    <string name="no_photo_attached">暂未上传照片</string>
+    <string name="tap_to_zoom">点击查看大图</string>
+    <string name="btn_cancel">取消</string>
+    <string name="btn_save">保存</string>
+    <string name="btn_delete">删除</string>
+    <string name="cd_close">关闭</string>
+    <string name="cert_viewer_title">体检证明：%1$s</string>
+    <string name="error_name_required">姓和名不能为空</string>
+
+    <!-- Trainings Screen -->
+    <string name="trainings_title">训练与考勤</string>
+    <string name="trainings_subtitle">管理训练课次、点名和场地</string>
+    <string name="empty_trainings">暂无训练计划</string>
+    <string name="btn_create_first_training">创建首次训练</string>
+    <string name="tap_for_roll_call">点击进行考勤点名</string>
+    <string name="roll_call_title">训练点名表</string>
+    <string name="presence_summary">出勤：%1$d / %2$d (%3$d%%)</string>
+    <string name="btn_all_present">全部出勤</string>
+    <string name="status_present">出勤</string>
+    <string name="status_absent">缺席</string>
+    <string name="status_excused">请假</string>
+    <string name="status_injured">伤病</string>
+    <string name="dialog_delete_training_title">删除本次训练？</string>
+    <string name="dialog_delete_training_msg">%1$s 的训练课次及考勤记录将被删除。</string>
+    <string name="dialog_new_training_title">新建训练课</string>
+    <string name="field_date">日期 (dd/mm/yyyy)</string>
+    <string name="field_time">时间（如 17:00 - 18:30）</string>
+    <string name="field_location">田径场 / 体育馆</string>
+    <string name="field_training_title">训练主题</string>
+    <string name="field_training_notes">器材 / 备注</string>
+    <string name="btn_create_training">创建训练</string>
+    <string name="default_training_location">市政田径场</string>
+    <string name="default_training_title">田径专项训练</string>
+
+    <!-- Payments Screen -->
+    <string name="payments_title">会费与收支</string>
+    <string name="payments_subtitle">月度队员会费与团队支出</string>
+    <string name="tab_monthly_fees">月度会费</string>
+    <string name="tab_club_expenses">团队支出</string>
+    <string name="label_expected">应收</string>
+    <string name="label_collected">实收</string>
+    <string name="label_pending">待缴</string>
+    <string name="athletes_count_suffix">%1$d 人</string>
+    <string name="no_fees_for_month">%1$s 暂未生成会费账单</string>
+    <string name="btn_generate_fees">为在训队员生成月费</string>
+    <string name="fees_list_count">会费列表 (%1$d)</string>
+    <string name="btn_sync_new_athletes">同步新队员</string>
+    <string name="fees_generated_toast">已生成 %1$s 的月费账单！</string>
+    <string name="status_paid">已缴</string>
+    <string name="status_unpaid">未缴</string>
+    <string name="fee_label">会费：%1$s</string>
+    <string name="paid_on_info">• %1$s 已缴 (%2$s)</string>
+    <string name="total_expenses_label">总支出：%1$s</string>
+    <string name="expenses_subtitle">器材、跨栏架、场地费、号码布</string>
+    <string name="btn_new_expense">新增支出</string>
+    <string name="empty_expenses">暂无支出记录</string>
+    <string name="dialog_edit_payment">缴费详情：%1$s</string>
+    <string name="expected_fee_label">应收金额：%1$s</string>
+    <string name="field_amount_paid">实收金额</string>
+    <string name="field_payment_date">缴费日期 (dd/mm/yyyy)</string>
+    <string name="field_payment_method">方式（现金 / 转账 / 刷卡）</string>
+    <string name="field_receipt_notes">备注 / 收据号</string>
+    <string name="dialog_new_expense">新增团队支出</string>
+    <string name="field_expense_desc">说明（如 跨栏架, 计时器）</string>
+    <string name="field_amount">金额</string>
+    <string name="field_expense_category">类别（器材 / 场地 / 其他）</string>
+    <string name="default_payment_method">现金</string>
+    <string name="default_expense_category">器材</string>
+
+    <!-- Backup & Reports Screen -->
+    <string name="backup_title">备份与 PDF 报表</string>
+    <string name="backup_subtitle">离线数据保护、导出与恢复</string>
+    <string name="offline_title">100% 离线运行</string>
+    <string name="offline_desc">所有队员信息、考勤、费用及体检照片均保存在手机本地，无需联网。</string>
+    <string name="backup_card_title">重装或换机数据备份</string>
+    <string name="backup_card_desc">卸载或从 GitHub 安装新版 APK 前，请先导出备份。当前数据：%1$d 名队员，%2$d 份证明（含照片），%3$d 次训练，%4$d 条缴费记录。</string>
+    <string name="btn_share_backup">分享 / 保存完整备份 (.json)</string>
+    <string name="btn_restore_backup">从备份文件恢复数据</string>
+    <string name="btn_clear_demo_data">清空所有数据 / 重新开始</string>
+    <string name="pdf_card_title">可打印 A4 PDF 报表</string>
+    <string name="pdf_card_desc">支持 50+ 名队员的多页 A4 PDF 文档，方便打印或分享给家长。</string>
+    <string name="btn_pdf_athletes">导出队员与体检证明总表 (PDF)</string>
+    <string name="dialog_restore_title">确认恢复备份？</string>
+    <string name="dialog_restore_msg">此操作将使用所选备份文件替换当前数据库（含队员、考勤、证明及照片）。</string>
+    <string name="btn_confirm_restore">确认恢复</string>
+    <string name="dialog_clear_title">清空所有俱乐部数据？</string>
+    <string name="dialog_clear_msg">将永久删除所有示例或当前队员、训练、费用、支出及证明照片。如有需要请先导出备份。</string>
+    <string name="btn_confirm_clear">全部删除</string>
+    <string name="data_cleared_toast">数据已清空，可以开始录入您的队员！</string>
+    <string name="restore_success_msg">恢复成功！%1$d 名队员，%2$d 份证明，%3$d 次训练。</string>
+    <string name="restore_error_msg">恢复失败：%1$s</string>
+    <string name="backup_error_msg">创建备份出错：%1$s</string>
+    <string name="backup_file_read_error">无法读取所选文件</string>
+    <string name="share_backup_chooser">保存或分享备份...</string>
+    <string name="share_backup_subject">SportTeam 备份 - %1$s</string>
+    <string name="share_backup_text">SportTeam 完整备份文件（含数据与体检证明照片），请妥善保存用于重装恢复。</string>
+
+    <!-- PDF Report Strings -->
+    <string name="pdf_athletes_title">SPORTTEAM - 队员与体检证明总表</string>
+    <string name="pdf_athletes_subtitle">队员名单与体检有效期汇总 · 总人数：%1$d</string>
+    <string name="pdf_col_athlete">队员姓名</string>
+    <string name="pdf_col_cat_spec">组别 / 主项</string>
+    <string name="pdf_col_contact">联系电话 / 家长</string>
+    <string name="pdf_col_expiry">到期日期</string>
+    <string name="pdf_col_status">体检状态</string>
+    <string name="pdf_status_missing">缺失</string>
+    <string name="pdf_status_expired">已过期</string>
+    <string name="pdf_status_expiring">即将到期</string>
+    <string name="pdf_status_valid">有效</string>
+    <string name="pdf_payments_title">SPORTTEAM - 月度会费报表</string>
+    <string name="pdf_payments_subtitle">月份：%1$s | 实收：%2$s / %3$s | 待缴：%4$d</string>
+    <string name="pdf_col_due">应收</string>
+    <string name="pdf_col_paid">实收</string>
+    <string name="pdf_col_pay_status">状态</string>
+    <string name="pdf_col_pay_info">日期与方式</string>
+    <string name="pdf_attendance_title">SPORTTEAM - 训练考勤签到表</string>
+    <string name="pdf_attendance_subtitle">日期：%1$s (%2$s) | 地点：%3$s | 出勤：%4$d/%5$d (%6$d%%)</string>
+    <string name="pdf_col_category">组别</string>
+    <string name="pdf_col_att_status">考勤状态</string>
+    <string name="pdf_col_notes">备注</string>
+    <string name="pdf_generated_on">生成时间：%1$s · 第 %2$d/%3$d 页</string>
+    <string name="pdf_footer">SportTeam - 青少年田径俱乐部管理 | 内部存档文件</string>
+    <string name="pdf_share_chooser">分享 PDF 报表...</string>
+    <string name="pdf_share_text">附件为 SportTeam PDF 报表：%1$s</string>
+    <string name="pdf_report_athletes_name">队员与体检证明</string>
+    <string name="pdf_report_payments_name">会费报表 %1$s</string>
+    <string name="pdf_report_attendance_name">训练考勤 %1$s</string>
+
+    <!-- Contact Errors -->
+    <string name="err_invalid_phone">无效的电话号码</string>
+    <string name="err_no_whatsapp_phone">未填写电话号码</string>
+    <string name="err_no_whatsapp_app">无法打开 WhatsApp</string>
+    <string name="err_invalid_email">无效的电子邮箱</string>
+    <string name="err_no_email_app">未找到电子邮件应用</string>
+
+    <!-- 行政管理与 CSV 快速导入 -->
+    <string name="btn_import_csv">导入 CSV</string>
+    <string name="section_additional_notes">补充备注与可选信息</string>
+    <string name="csv_dialog_title">CSV 名单快速导入</string>
+    <string name="csv_dialog_subtitle">开放 UTF-8 标准 (.csv) · 不使用专有格式</string>
+    <string name="csv_format_hint">请选择由 LibreOffice Calc、Google 表格或文本编辑器导出的逗号 (,) 或分号 (;) 分隔的标准 .csv 文件。可先导出模板查看支持列名。</string>
+    <string name="btn_pick_csv">选择 .csv 文件</string>
+    <string name="btn_csv_template">CSV 模板</string>
+    <string name="csv_preview_summary">准备导入 %1$d 名队员</string>
+    <string name="csv_skipped_rows">已跳过 %1$d 条不完整记录</string>
+    <string name="csv_skip_duplicates">跳过名单中已存在的队员</string>
+    <string name="btn_import_count">导入 (%1$d)</string>
+    <string name="csv_no_rows_found">该 CSV 文件中未找到有效的队员数据</string>
+    <string name="csv_read_error">读取 CSV 文件失败：%1$s</string>
+    <string name="csv_import_done">成功导入 %1$d 名队员！</string>
+    <string name="csv_import_done_with_skip">成功导入 %1$d 名队员（已跳过 %2$d 条重复记录）。</string>
+    <string name="csv_template_subject">SportTeam 队员名单 CSV 模板</string>
+    <string name="csv_template_text">用于 SportTeam 快速导入队员名单的开放 UTF-8 CSV 模板。</string>
+    <string name="csv_template_chooser">保存或分享 CSV 模板...</string>
+</resources>

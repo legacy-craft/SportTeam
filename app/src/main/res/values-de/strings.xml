@@ -1,0 +1,263 @@
+<resources>
+    <string name="app_name">SportTeam</string>
+    <string name="app_subtitle">Elternverwaltung · Atteste &amp; Monatsbeiträge</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_dashboard">Start</string>
+    <string name="nav_athletes">Athleten</string>
+    <string name="nav_trainings">Training</string>
+    <string name="nav_payments">Beiträge</string>
+    <string name="nav_backup">Backup</string>
+    <string name="cd_notifications">Benachrichtigungen</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_overview">Vereinsübersicht</string>
+    <string name="kpi_active_athletes">Aktive Athleten</string>
+    <string name="kpi_trainings">Trainings</string>
+    <string name="kpi_expired_certs">Abgelaufene Atteste</string>
+    <string name="kpi_unpaid_fees">Offene Beiträge</string>
+    <string name="quick_actions">Schnellaktionen</string>
+    <string name="btn_new_training">Training</string>
+    <string name="btn_new_athlete">Neuer Athlet</string>
+    <string name="notification_center">Erinnerungen &amp; Hinweise</string>
+    <string name="alerts_count">%1$d Hinweise</string>
+    <string name="all_clear_title">Alles aktuell!</string>
+    <string name="all_clear_desc">Keine abgelaufenen ärztlichen Atteste und alle Monatsbeiträge sind beglichen.</string>
+    <string name="tips_title">Tipps für Elternkontakt &amp; Verwaltung</string>
+    <string name="tips_body">• Elternkontakte: Senden Sie mit einem Tipp eine vorgefertigte WhatsApp-Erinnerung zu Beiträgen oder Attesten.\n• Attest-Fotos: Foto aus der Galerie wählen oder das ärztliche Jahresattest direkt abfotografieren.\n• Schnellstart: Importieren Sie Ihre Liste über eine offene .csv-Datei und sichern Sie vor APK-Updates im .json-Format.</string>
+
+    <!-- Alerts -->
+    <string name="alert_cert_missing_title">Ärztliches Attest fehlt</string>
+    <string name="alert_cert_missing_desc">Für %1$s wurde noch kein Attest hochgeladen.</string>
+    <string name="alert_urgent">Dringend</string>
+    <string name="alert_cert_expired_title">Attest abgelaufen!</string>
+    <string name="alert_cert_expired_desc">Das Attest von %1$s ist am %2$s abgelaufen. Erneuerung erforderlich.</string>
+    <string name="alert_expired_on">Abgelaufen am %1$s</string>
+    <string name="alert_cert_expiring_title">Attest läuft bald ab (%1$d Tage)</string>
+    <string name="alert_cert_expiring_desc">%1$s: läuft am %2$s ab. Bitte Untersuchung einplanen.</string>
+    <string name="alert_expires_on">Läuft ab am %1$s</string>
+    <string name="alert_unpaid_title">Beitrag %1$s offen</string>
+    <string name="alert_unpaid_desc">%1$s: Monatsbeitrag %2$s noch offen.</string>
+    <string name="alert_training_today_title">Heute Training!</string>
+    <string name="alert_training_upcoming_title">Nächstes Training (%1$s)</string>
+    <string name="alert_training_desc">%1$s um %2$s · %3$s.</string>
+    <string name="btn_whatsapp_remind">Per WhatsApp erinnern</string>
+    <string name="btn_take_attendance">Anwesenheit erfassen</string>
+    <string name="btn_go_to_fees">Zu Beiträgen</string>
+    <string name="btn_view_athlete">Athlet ansehen</string>
+
+    <!-- WhatsApp Pre-filled Messages -->
+    <string name="wa_cert_expired_msg">Hallo! Das Sportattest von %1$s ist abgelaufen. Bitte bald erneuern, damit das Training sicher weitergehen kann. Danke! (SportTeam)</string>
+    <string name="wa_cert_expiring_msg">Hallo! Kleine Erinnerung: Das Sportattest von %1$s läuft bald ab (%2$s). Bitte rechtzeitig erneuern. Danke! (SportTeam)</string>
+    <string name="wa_fee_msg">Hallo! Kurze Erinnerung an den Monatsbeitrag (%1$s) für %2$s (%3$s). Vielen Dank! (SportTeam)</string>
+    <string name="wa_general_msg">Hallo! Nachricht von SportTeam bezüglich %1$s.</string>
+
+    <!-- Athletes Screen -->
+    <string name="search_athletes_hint">Name, Eltern, Pass-Nr. suchen...</string>
+    <string name="cd_clear">Löschen</string>
+    <string name="btn_pdf">PDF</string>
+    <string name="filter_all">Alle (%1$d)</string>
+    <string name="filter_cert_ok">Attest OK</string>
+    <string name="filter_cert_expiring">Läuft ab (&lt;30T)</string>
+    <string name="filter_cert_expired">Abgelaufen</string>
+    <string name="filter_cat_all">Alle Gruppen</string>
+    <string name="empty_athletes">Noch keine Athleten eingetragen</string>
+    <string name="empty_athletes_filtered">Keine Athleten für diese Filter gefunden</string>
+    <string name="cd_add_athlete">Athlet hinzufügen</string>
+    <string name="cert_missing">Attest fehlt</string>
+    <string name="cert_expired">Abgelaufen (%1$s)</string>
+    <string name="cert_expiring">Läuft ab am %1$s</string>
+    <string name="cert_valid">Gültig bis %1$s</string>
+    <string name="cert_photo_attached">Foto angehängt</string>
+    <string name="inactive_badge">Inaktiv</string>
+    <string name="cd_call">Anrufen</string>
+    <string name="cd_whatsapp">WhatsApp</string>
+    <string name="cd_email">E-Mail</string>
+
+    <!-- Athlete Detail Dialog -->
+    <string name="dialog_new_athlete">Neuer Athlet</string>
+    <string name="dialog_edit_athlete_sub">Athletenprofil &amp; Attest</string>
+    <string name="dialog_new_athlete_sub">Stammdaten eingeben</string>
+    <string name="tab_profile">Profil</string>
+    <string name="tab_medical_cert">Attest</string>
+    <string name="field_first_name">Vorname *</string>
+    <string name="field_last_name">Nachname *</string>
+    <string name="field_category">Altersklasse (z.B. U10, U12)</string>
+    <string name="field_specialty">Disziplin (z.B. Sprint, Weitsprung)</string>
+    <string name="field_birth_date">Geburtsdatum (TT/MM/JJJJ)</string>
+    <string name="field_membership_id">Verbands-/Mitgliedsnummer</string>
+    <string name="field_address">Adresse</string>
+    <string name="field_phone">Telefon Athlet</string>
+    <string name="field_email">E-Mail</string>
+    <string name="parent_section_title">Eltern / Erziehungsberechtigte</string>
+    <string name="field_parent_name">Name Elternteil</string>
+    <string name="field_parent_phone">Telefon Eltern (WhatsApp / Notfall)</string>
+    <string name="field_monthly_fee">Monatsbeitrag</string>
+    <string name="field_active_status">Aktives Mitglied</string>
+    <string name="field_active_desc">In Anwesenheitslisten und Beiträgen enthalten</string>
+    <string name="field_notes">Notizen (Allergien, Trikotgröße...)</string>
+    <string name="cert_section_title">Jährliches Sportattest</string>
+    <string name="cert_section_desc">1 Jahr gültig. Automatische Warnung 30 Tage vor Ablauf.</string>
+    <string name="field_issue_date">Ausstellungsdatum (TT/MM/JJJJ)</string>
+    <string name="field_expiry_date">Ablaufdatum *</string>
+    <string name="field_doctor">Arzt / Sportmedizinisches Zentrum</string>
+    <string name="field_cert_notes">Art (Wettkampf / Breitensport)</string>
+    <string name="cert_photo_title">Foto des Attests</string>
+    <string name="btn_take_photo">Kamera</string>
+    <string name="btn_pick_gallery">Galerie</string>
+    <string name="btn_remove_photo">Foto entfernen</string>
+    <string name="no_photo_attached">Kein Foto angehängt</string>
+    <string name="tap_to_zoom">Tippen zum Vergrößern</string>
+    <string name="btn_cancel">Abbrechen</string>
+    <string name="btn_save">Speichern</string>
+    <string name="btn_delete">Löschen</string>
+    <string name="cd_close">Schließen</string>
+    <string name="cert_viewer_title">Attest: %1$s</string>
+    <string name="error_name_required">Vor- und Nachname sind erforderlich</string>
+
+    <!-- Trainings Screen -->
+    <string name="trainings_title">Training &amp; Anwesenheit</string>
+    <string name="trainings_subtitle">Einheiten, Anwesenheitsliste &amp; Orte</string>
+    <string name="empty_trainings">Kein Training geplant</string>
+    <string name="btn_create_first_training">Erstes Training erstellen</string>
+    <string name="tap_for_roll_call">Tippen für Anwesenheitsliste</string>
+    <string name="roll_call_title">Anwesenheitsliste</string>
+    <string name="presence_summary">Anwesend: %1$d von %2$d (%3$d%%)</string>
+    <string name="btn_all_present">Alle anwesend</string>
+    <string name="status_present">Anwesend</string>
+    <string name="status_absent">Abwesend</string>
+    <string name="status_excused">Entschuldigt</string>
+    <string name="status_injured">Verletzt</string>
+    <string name="dialog_delete_training_title">Training löschen?</string>
+    <string name="dialog_delete_training_msg">Das Training am %1$s und die Anwesenheiten werden gelöscht.</string>
+    <string name="dialog_new_training_title">Neues Training</string>
+    <string name="field_date">Datum (TT/MM/JJJJ)</string>
+    <string name="field_time">Uhrzeit (z.B. 17:00 - 18:30)</string>
+    <string name="field_location">Stadion / Laufbahn / Halle</string>
+    <string name="field_training_title">Trainingsschwerpunkt</string>
+    <string name="field_training_notes">Material / Notizen</string>
+    <string name="btn_create_training">Training erstellen</string>
+    <string name="default_training_location">Städtische Leichtathletikanlage</string>
+    <string name="default_training_title">Leichtathletik-Training</string>
+
+    <!-- Payments Screen -->
+    <string name="payments_title">Beiträge &amp; Kasse</string>
+    <string name="payments_subtitle">Monatsbeiträge und Vereinsausgaben</string>
+    <string name="tab_monthly_fees">Beiträge</string>
+    <string name="tab_club_expenses">Ausgaben</string>
+    <string name="label_expected">Soll</string>
+    <string name="label_collected">Eingegangen</string>
+    <string name="label_pending">Offen</string>
+    <string name="athletes_count_suffix">%1$d Athleten</string>
+    <string name="no_fees_for_month">Keine Beiträge für %1$s erstellt</string>
+    <string name="btn_generate_fees">Beiträge für Aktive erstellen</string>
+    <string name="fees_list_count">Beitragsliste (%1$d)</string>
+    <string name="btn_sync_new_athletes">Neue Athleten abgleichen</string>
+    <string name="fees_generated_toast">Beiträge für %1$s erstellt!</string>
+    <string name="status_paid">BEZAHLT</string>
+    <string name="status_unpaid">OFFEN</string>
+    <string name="fee_label">Beitrag: %1$s</string>
+    <string name="paid_on_info">• Bezahlt am %1$s (%2$s)</string>
+    <string name="total_expenses_label">Gesamtausgaben: %1$s</string>
+    <string name="expenses_subtitle">Ausrüstung, Hürden, Startnummern</string>
+    <string name="btn_new_expense">Neue Ausgabe</string>
+    <string name="empty_expenses">Keine Ausgaben erfasst</string>
+    <string name="dialog_edit_payment">Zahlungsdetails: %1$s</string>
+    <string name="expected_fee_label">Erwarteter Beitrag: %1$s</string>
+    <string name="field_amount_paid">Bezahlter Betrag</string>
+    <string name="field_payment_date">Zahlungsdatum (TT/MM/JJJJ)</string>
+    <string name="field_payment_method">Zahlungsart (Bar / Überweisung)</string>
+    <string name="field_receipt_notes">Notizen / Quittungsnr.</string>
+    <string name="dialog_new_expense">Neue Vereinsausgabe</string>
+    <string name="field_expense_desc">Beschreibung (z.B. Hürden, Stoppuhren)</string>
+    <string name="field_amount">Betrag</string>
+    <string name="field_expense_category">Kategorie (Material / Anlage / Sonstiges)</string>
+    <string name="default_payment_method">Bar</string>
+    <string name="default_expense_category">Material</string>
+
+    <!-- Backup & Reports Screen -->
+    <string name="backup_title">Backup &amp; PDF-Berichte</string>
+    <string name="backup_subtitle">Offline-Datenschutz, Export und Wiederherstellung</string>
+    <string name="offline_title">100% Offline-Betrieb</string>
+    <string name="offline_desc">Profile, Anwesenheiten, Beiträge und Attestfotos bleiben lokal auf Ihrem Gerät gespeichert.</string>
+    <string name="backup_card_title">Backup vor Neuinstallation oder Gerätewechsel</string>
+    <string name="backup_card_desc">Exportieren Sie ein Backup, bevor Sie eine neue APK von GitHub installieren. Aktuell: %1$d Athleten, %2$d Atteste (mit Fotos), %3$d Trainings, %4$d Zahlungen.</string>
+    <string name="btn_share_backup">Vollständiges Backup teilen (.json)</string>
+    <string name="btn_restore_backup">Aus Backup-Datei wiederherstellen</string>
+    <string name="btn_clear_demo_data">Alle Daten löschen / Neu starten</string>
+    <string name="pdf_card_title">Druckbare PDF-Berichte (A4)</string>
+    <string name="pdf_card_desc">Mehrseitige PDF-Dokumente für 50+ Athleten, bereit zum Drucken oder Teilen.</string>
+    <string name="btn_pdf_athletes">Gesamtbericht Athleten &amp; Atteste (PDF)</string>
+    <string name="dialog_restore_title">Backup wiederherstellen?</string>
+    <string name="dialog_restore_msg">Aktuelle Daten werden durch die ausgewählte Datei ersetzt (Athleten, Anwesenheit, Atteste und Fotos).</string>
+    <string name="btn_confirm_restore">Wiederherstellen</string>
+    <string name="dialog_clear_title">Alle Daten löschen?</string>
+    <string name="dialog_clear_msg">Alle Athleten, Trainings, Beiträge, Ausgaben und Fotos werden dauerhaft gelöscht.</string>
+    <string name="btn_confirm_clear">Alles löschen</string>
+    <string name="data_cleared_toast">Daten gelöscht. Bereit für Ihren Verein!</string>
+    <string name="restore_success_msg">Wiederhergestellt: %1$d Athleten, %2$d Atteste, %3$d Trainings.</string>
+    <string name="restore_error_msg">Wiederherstellungsfehler: %1$s</string>
+    <string name="backup_error_msg">Backup-Fehler: %1$s</string>
+    <string name="backup_file_read_error">Ausgewählte Datei konnte nicht gelesen werden</string>
+    <string name="share_backup_chooser">Backup speichern oder teilen über...</string>
+    <string name="share_backup_subject">SportTeam Backup - %1$s</string>
+    <string name="share_backup_text">Vollständige SportTeam-Sicherungsdatei (Daten und Attestfotos).</string>
+
+    <!-- PDF Report Strings -->
+    <string name="pdf_athletes_title">SPORTTEAM - ATHLETEN &amp; ÄRZTLICHE ATTESTE</string>
+    <string name="pdf_athletes_subtitle">Übersicht Mitglieder &amp; Sporttauglichkeit · Gesamt: %1$d</string>
+    <string name="pdf_col_athlete">Athlet (Nachname, Vorname)</string>
+    <string name="pdf_col_cat_spec">Klasse / Disziplin</string>
+    <string name="pdf_col_contact">Telefon / Eltern</string>
+    <string name="pdf_col_expiry">Ablaufdatum</string>
+    <string name="pdf_col_status">Status</string>
+    <string name="pdf_status_missing">FEHLT</string>
+    <string name="pdf_status_expired">ABGELAUFEN</string>
+    <string name="pdf_status_expiring">LÄUFT AB</string>
+    <string name="pdf_status_valid">GÜLTIG</string>
+    <string name="pdf_payments_title">SPORTTEAM - MONATSBEITRÄGE BERICHT</string>
+    <string name="pdf_payments_subtitle">Monat: %1$s | Eingegangen: %2$s / %3$s | Offen: %4$d</string>
+    <string name="pdf_col_due">Soll</string>
+    <string name="pdf_col_paid">Bezahlt</string>
+    <string name="pdf_col_pay_status">Status</string>
+    <string name="pdf_col_pay_info">Datum &amp; Art</string>
+    <string name="pdf_attendance_title">SPORTTEAM - ANWESENHEITSLISTE</string>
+    <string name="pdf_attendance_subtitle">Datum: %1$s (%2$s) | Ort: %3$s | Anwesend: %4$d/%5$d (%6$d%%)</string>
+    <string name="pdf_col_category">Gruppe</string>
+    <string name="pdf_col_att_status">Anwesenheit</string>
+    <string name="pdf_col_notes">Notizen</string>
+    <string name="pdf_generated_on">Erstellt am %1$s · Seite %2$d/%3$d</string>
+    <string name="pdf_footer">SportTeam - Jugend-Leichtathletik | Vereinsinternes Dokument</string>
+    <string name="pdf_share_chooser">PDF-Bericht teilen über...</string>
+    <string name="pdf_share_text">Anbei der SportTeam-PDF-Bericht: %1$s</string>
+    <string name="pdf_report_athletes_name">Athleten und Atteste</string>
+    <string name="pdf_report_payments_name">Beiträge %1$s</string>
+    <string name="pdf_report_attendance_name">Anwesenheit %1$s</string>
+
+    <!-- Contact Errors -->
+    <string name="err_invalid_phone">Ungültige Telefonnummer</string>
+    <string name="err_no_whatsapp_phone">Keine Telefonnummer angegeben</string>
+    <string name="err_no_whatsapp_app">WhatsApp konnte nicht geöffnet werden</string>
+    <string name="err_invalid_email">Ungültige E-Mail-Adresse</string>
+    <string name="err_no_email_app">Keine E-Mail-App gefunden</string>
+
+    <!-- Verwaltung & CSV-Schnellimport -->
+    <string name="btn_import_csv">CSV Import</string>
+    <string name="section_additional_notes">Zusätzliche Notizen &amp; optionale Angaben</string>
+    <string name="csv_dialog_title">Schneller CSV-Listenimport</string>
+    <string name="csv_dialog_subtitle">Offenes UTF-8-Format (.csv) · Keine proprietären Formate</string>
+    <string name="csv_format_hint">Wählen Sie eine Standard-.csv-Datei mit Komma (,) oder Semikolon (;) aus LibreOffice Calc, Google Sheets oder einem Texteditor. Laden Sie die Vorlage für unterstützte Spalten herunter.</string>
+    <string name="btn_pick_csv">.csv-Datei wählen</string>
+    <string name="btn_csv_template">CSV-Vorlage</string>
+    <string name="csv_preview_summary">Bereit zum Import von %1$d Athleten</string>
+    <string name="csv_skipped_rows">%1$d unvollständige Zeilen übersprungen</string>
+    <string name="csv_skip_duplicates">Bereits vorhandene Athleten überspringen</string>
+    <string name="btn_import_count">Importieren (%1$d)</string>
+    <string name="csv_no_rows_found">Keine gültigen Athletenzeilen in der CSV-Datei gefunden</string>
+    <string name="csv_read_error">Fehler beim Lesen der CSV-Datei: %1$s</string>
+    <string name="csv_import_done">%1$d Athleten erfolgreich importiert!</string>
+    <string name="csv_import_done_with_skip">%1$d Athleten importiert (%2$d Duplikate übersprungen).</string>
+    <string name="csv_template_subject">SportTeam CSV-Listenvorlage</string>
+    <string name="csv_template_text">Offene UTF-8-CSV-Vorlage für den Schnellimport in SportTeam.</string>
+    <string name="csv_template_chooser">CSV-Vorlage speichern oder teilen über...</string>
+</resources>

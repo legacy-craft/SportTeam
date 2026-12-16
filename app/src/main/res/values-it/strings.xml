@@ -1,0 +1,263 @@
+<resources>
+    <string name="app_name">SportTeam</string>
+    <string name="app_subtitle">Segreteria Genitori · Certificati e Rette</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_dashboard">Bacheca</string>
+    <string name="nav_athletes">Atleti</string>
+    <string name="nav_trainings">Allenamenti</string>
+    <string name="nav_payments">Quote</string>
+    <string name="nav_backup">Backup</string>
+    <string name="cd_notifications">Notifiche</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_overview">Panoramica Gruppo</string>
+    <string name="kpi_active_athletes">Atleti Attivi</string>
+    <string name="kpi_trainings">Allenamenti</string>
+    <string name="kpi_expired_certs">Certificati Scaduti</string>
+    <string name="kpi_unpaid_fees">Quote in Sospeso</string>
+    <string name="quick_actions">Azioni Rapide</string>
+    <string name="btn_new_training">Allenamento</string>
+    <string name="btn_new_athlete">Nuovo Atleta</string>
+    <string name="notification_center">Centro Notifiche &amp; Promemoria</string>
+    <string name="alerts_count">%1$d avvisi</string>
+    <string name="all_clear_title">Tutto in regola!</string>
+    <string name="all_clear_desc">Nessun certificato scaduto e tutte le quote del mese risultano saldate.</string>
+    <string name="tips_title">Consigli per Segreteria &amp; Genitori</string>
+    <string name="tips_body">• Rapporti con i genitori: invia un promemoria WhatsApp precompilato per rette o certificati in un tocco.\n• Foto certificati: allega la foto dalla galleria o fotografa il certificato cartaceo annuale.\n• Avvio rapido: importa tutto l\'elenco da un file .csv aperto ed esporta sempre un backup .json prima di aggiornare l\'APK.</string>
+
+    <!-- Alerts -->
+    <string name="alert_cert_missing_title">Certificato Medico Mancante</string>
+    <string name="alert_cert_missing_desc">%1$s non ha ancora caricato alcun certificato medico.</string>
+    <string name="alert_urgent">Urgente</string>
+    <string name="alert_cert_expired_title">Certificato Medico Scaduto!</string>
+    <string name="alert_cert_expired_desc">Il certificato di %1$s è scaduto il %2$s. Rinnovo necessario per allenamenti e gare.</string>
+    <string name="alert_expired_on">Scaduto il %1$s</string>
+    <string name="alert_cert_expiring_title">Certificato in Scadenza (%1$d giorni)</string>
+    <string name="alert_cert_expiring_desc">%1$s: scadenza il %2$s. Ricordare la visita medica di rinnovo.</string>
+    <string name="alert_expires_on">Scade il %1$s</string>
+    <string name="alert_unpaid_title">Quota %1$s da Saldare</string>
+    <string name="alert_unpaid_desc">%1$s: quota mensile di %2$s in sospeso.</string>
+    <string name="alert_training_today_title">Allenamento Oggi!</string>
+    <string name="alert_training_upcoming_title">Prossimo Allenamento (%1$s)</string>
+    <string name="alert_training_desc">%1$s alle %2$s · %3$s.</string>
+    <string name="btn_whatsapp_remind">Avvisa su WhatsApp</string>
+    <string name="btn_take_attendance">Fai Appello Presenze</string>
+    <string name="btn_go_to_fees">Vai a Quote</string>
+    <string name="btn_view_athlete">Vedi Atleta</string>
+
+    <!-- WhatsApp Pre-filled Messages -->
+    <string name="wa_cert_expired_msg">Ciao! Ti avvisiamo che il certificato medico sportivo di %1$s è scaduto. Ti chiediamo di provvedere al rinnovo per poter continuare l\'attività in pista in sicurezza. Grazie! (SportTeam)</string>
+    <string name="wa_cert_expiring_msg">Ciao! Ti ricordiamo che il certificato medico sportivo di %1$s scadrà a breve (%2$s). Ti invitiamo a prenotare la visita per tempo. Grazie! (SportTeam)</string>
+    <string name="wa_fee_msg">Ciao! Ti ricordiamo cordialmente il pagamento della quota mensile (%1$s) per %2$s (%3$s). Grazie della collaborazione! (SportTeam)</string>
+    <string name="wa_general_msg">Ciao! Ti contatto da SportTeam per informazioni riguardanti %1$s.</string>
+
+    <!-- Athletes Screen -->
+    <string name="search_athletes_hint">Cerca nome, genitore, tessera...</string>
+    <string name="cd_clear">Cancella</string>
+    <string name="btn_pdf">PDF</string>
+    <string name="filter_all">Tutti (%1$d)</string>
+    <string name="filter_cert_ok">Certificato OK</string>
+    <string name="filter_cert_expiring">In Scadenza (&lt;30gg)</string>
+    <string name="filter_cert_expired">Scaduti / Mancanti</string>
+    <string name="filter_cat_all">Tutte le Categorie</string>
+    <string name="empty_athletes">Nessun atleta registrato</string>
+    <string name="empty_athletes_filtered">Nessun atleta trovato con questi filtri</string>
+    <string name="cd_add_athlete">Aggiungi Atleta</string>
+    <string name="cert_missing">Certificato Mancante</string>
+    <string name="cert_expired">Scaduto (%1$s)</string>
+    <string name="cert_expiring">In scadenza il %1$s</string>
+    <string name="cert_valid">Valido fino al %1$s</string>
+    <string name="cert_photo_attached">Foto allegata</string>
+    <string name="inactive_badge">Sospeso</string>
+    <string name="cd_call">Chiama</string>
+    <string name="cd_whatsapp">WhatsApp</string>
+    <string name="cd_email">Email</string>
+
+    <!-- Athlete Detail Dialog -->
+    <string name="dialog_new_athlete">Nuovo Atleta</string>
+    <string name="dialog_edit_athlete_sub">Scheda atleta e certificato</string>
+    <string name="dialog_new_athlete_sub">Inserimento anagrafica</string>
+    <string name="tab_profile">Anagrafica</string>
+    <string name="tab_medical_cert">Certificato</string>
+    <string name="field_first_name">Nome *</string>
+    <string name="field_last_name">Cognome *</string>
+    <string name="field_category">Categoria (es. Esordienti, Ragazzi)</string>
+    <string name="field_specialty">Specialità (es. Velocità, Lungo, Vortex)</string>
+    <string name="field_birth_date">Data di Nascita (gg/mm/aaaa)</string>
+    <string name="field_membership_id">Numero Tessera (FIDAL / Ente)</string>
+    <string name="field_address">Indirizzo di Residenza</string>
+    <string name="field_phone">Cellulare Atleta</string>
+    <string name="field_email">Email</string>
+    <string name="parent_section_title">Riferimento Genitore / Tutore</string>
+    <string name="field_parent_name">Nome Genitore (es. Mamma Laura)</string>
+    <string name="field_parent_phone">Telefono Genitore (WhatsApp / Emergenze)</string>
+    <string name="field_monthly_fee">Quota Mensile</string>
+    <string name="field_active_status">Atleta Attivo</string>
+    <string name="field_active_desc">Incluso negli appelli e nelle quote mensili</string>
+    <string name="field_notes">Note (allergie, taglia maglia, scarpe...)</string>
+    <string name="cert_section_title">Certificato Idoneità Sportiva (Annuale)</string>
+    <string name="cert_section_desc">Validità annuale. L\'app avvisa automaticamente 30 giorni prima della scadenza.</string>
+    <string name="field_issue_date">Data Rilascio (gg/mm/aaaa)</string>
+    <string name="field_expiry_date">Data Scadenza *</string>
+    <string name="field_doctor">Medico / Centro Medicina Sportiva</string>
+    <string name="field_cert_notes">Tipo Certificato (Agonistico / Non agonistico)</string>
+    <string name="cert_photo_title">Foto Certificato Medico</string>
+    <string name="btn_take_photo">Fotocamera</string>
+    <string name="btn_pick_gallery">Galleria</string>
+    <string name="btn_remove_photo">Rimuovi foto</string>
+    <string name="no_photo_attached">Nessuna foto allegata</string>
+    <string name="tap_to_zoom">Tocca per ingrandire</string>
+    <string name="btn_cancel">Annulla</string>
+    <string name="btn_save">Salva</string>
+    <string name="btn_delete">Elimina</string>
+    <string name="cd_close">Chiudi</string>
+    <string name="cert_viewer_title">Certificato: %1$s</string>
+    <string name="error_name_required">Nome e cognome sono obbligatori</string>
+
+    <!-- Trainings Screen -->
+    <string name="trainings_title">Allenamenti e Presenze</string>
+    <string name="trainings_subtitle">Registro presenze, orari e pista</string>
+    <string name="empty_trainings">Nessun allenamento programmato</string>
+    <string name="btn_create_first_training">Crea Primo Allenamento</string>
+    <string name="tap_for_roll_call">Tocca per fare l\'appello presenze</string>
+    <string name="roll_call_title">Appello Presenze</string>
+    <string name="presence_summary">Presenti: %1$d su %2$d (%3$d%%)</string>
+    <string name="btn_all_present">Tutti Presenti</string>
+    <string name="status_present">Presente</string>
+    <string name="status_absent">Assente</string>
+    <string name="status_excused">Giustificato</string>
+    <string name="status_injured">Infortunato</string>
+    <string name="dialog_delete_training_title">Eliminare questo allenamento?</string>
+    <string name="dialog_delete_training_msg">L\'allenamento del %1$s e le relative presenze verranno cancellate.</string>
+    <string name="dialog_new_training_title">Nuovo Allenamento</string>
+    <string name="field_date">Data (gg/mm/aaaa)</string>
+    <string name="field_time">Orario (es. 17:00 - 18:30)</string>
+    <string name="field_location">Pista / Campo / Palestra</string>
+    <string name="field_training_title">Programma / Specialità</string>
+    <string name="field_training_notes">Materiale / Note (ostacoli, vortex...)</string>
+    <string name="btn_create_training">Crea Allenamento</string>
+    <string name="default_training_location">Pista Comunale di Atletica</string>
+    <string name="default_training_title">Allenamento di Atletica</string>
+
+    <!-- Payments Screen -->
+    <string name="payments_title">Quote &amp; Cassa Gruppo</string>
+    <string name="payments_subtitle">Gestione quote mensili e uscite</string>
+    <string name="tab_monthly_fees">Quote Mensili</string>
+    <string name="tab_club_expenses">Spese Gruppo</string>
+    <string name="label_expected">Previsto</string>
+    <string name="label_collected">Incassato</string>
+    <string name="label_pending">In Sospeso</string>
+    <string name="athletes_count_suffix">%1$d atleti</string>
+    <string name="no_fees_for_month">Nessuna quota generata per %1$s</string>
+    <string name="btn_generate_fees">Genera Quote per Atleti Attivi</string>
+    <string name="fees_list_count">Elenco Quote (%1$d)</string>
+    <string name="btn_sync_new_athletes">Sincronizza Nuovi Atleti</string>
+    <string name="fees_generated_toast">Quote per %1$s generate!</string>
+    <string name="status_paid">PAGATO</string>
+    <string name="status_unpaid">DA SALDARE</string>
+    <string name="fee_label">Quota: %1$s</string>
+    <string name="paid_on_info">• Pagato il %1$s (%2$s)</string>
+    <string name="total_expenses_label">Totale Uscite: %1$s</string>
+    <string name="expenses_subtitle">Attrezzatura, pista, ostacoli, pettorali</string>
+    <string name="btn_new_expense">Nuova Spesa</string>
+    <string name="empty_expenses">Nessuna spesa registrata</string>
+    <string name="dialog_edit_payment">Dettaglio Pagamento: %1$s</string>
+    <string name="expected_fee_label">Quota prevista: %1$s</string>
+    <string name="field_amount_paid">Importo Incassato</string>
+    <string name="field_payment_date">Data Pagamento (gg/mm/aaaa)</string>
+    <string name="field_payment_method">Metodo (Contanti / Bonifico / POS)</string>
+    <string name="field_receipt_notes">Note / N. Ricevuta</string>
+    <string name="dialog_new_expense">Nuova Spesa di Gruppo</string>
+    <string name="field_expense_desc">Descrizione (es. Ostacoli, Vortex, Affitto)</string>
+    <string name="field_amount">Importo</string>
+    <string name="field_expense_category">Categoria (Materiale / Pista / Altro)</string>
+    <string name="default_payment_method">Contanti</string>
+    <string name="default_expense_category">Materiale</string>
+
+    <!-- Backup & Reports Screen -->
+    <string name="backup_title">Backup &amp; Report PDF</string>
+    <string name="backup_subtitle">Salvataggio offline, esportazione e ripristino</string>
+    <string name="offline_title">Funzionamento 100% Offline</string>
+    <string name="offline_desc">Anagrafiche, presenze, quote e foto dei certificati restano salvate sul tuo telefono. Non serve internet.</string>
+    <string name="backup_card_title">Backup per Reinstallazione o Cambio Telefono</string>
+    <string name="backup_card_desc">Prima di disinstallare o installare un nuovo APK da GitHub, esporta il backup. Dati attuali: %1$d atleti, %2$d certificati (con foto), %3$d allenamenti, %4$d pagamenti.</string>
+    <string name="btn_share_backup">Condividi / Salva Backup Completo (.json)</string>
+    <string name="btn_restore_backup">Ripristina Dati da File Backup</string>
+    <string name="btn_clear_demo_data">Svuota Tutto / Inizia da Zero</string>
+    <string name="pdf_card_title">Reportistica PDF Stampabile (A4)</string>
+    <string name="pdf_card_desc">Documenti PDF multipagina pensati per 50+ ragazzi, pronti per stampa o invio ai genitori.</string>
+    <string name="btn_pdf_athletes">Report Completo Atleti &amp; Certificati</string>
+    <string name="dialog_restore_title">Ripristinare i dati dal backup?</string>
+    <string name="dialog_restore_msg">Questa operazione sostituirà il database attuale con i dati del file selezionato (atleti, presenze, certificati e foto).</string>
+    <string name="btn_confirm_restore">Conferma Ripristino</string>
+    <string name="dialog_clear_title">Azzerare tutti i dati?</string>
+    <string name="dialog_clear_msg">Verranno eliminati tutti gli atleti di esempio o attuali, allenamenti, quote, spese e foto dei certificati. Esporta un backup prima se ti serve.</string>
+    <string name="btn_confirm_clear">Elimina Tutto</string>
+    <string name="data_cleared_toast">Dati azzerati! Pronto per inserire i tuoi atleti.</string>
+    <string name="restore_success_msg">Ripristino completato! %1$d atleti, %2$d certificati, %3$d allenamenti.</string>
+    <string name="restore_error_msg">Errore ripristino: %1$s</string>
+    <string name="backup_error_msg">Errore creazione backup: %1$s</string>
+    <string name="backup_file_read_error">Impossibile leggere il file selezionato</string>
+    <string name="share_backup_chooser">Salva o invia backup con...</string>
+    <string name="share_backup_subject">Backup SportTeam - %1$s</string>
+    <string name="share_backup_text">File di backup completo di SportTeam (dati e foto certificati). Conservalo per ripristinare dopo la reinstallazione.</string>
+
+    <!-- PDF Report Strings -->
+    <string name="pdf_athletes_title">SPORTTEAM - ELENCO ATLETI E CERTIFICATI MEDICI</string>
+    <string name="pdf_athletes_subtitle">Riepilogo anagrafico e scadenze idoneità · Totale atleti: %1$d</string>
+    <string name="pdf_col_athlete">Atleta (Cognome Nome)</string>
+    <string name="pdf_col_cat_spec">Categoria / Specialità</string>
+    <string name="pdf_col_contact">Telefono / Genitore</string>
+    <string name="pdf_col_expiry">Scadenza Cert.</string>
+    <string name="pdf_col_status">Stato Idoneità</string>
+    <string name="pdf_status_missing">MANCANTE</string>
+    <string name="pdf_status_expired">SCADUTO</string>
+    <string name="pdf_status_expiring">IN SCADENZA</string>
+    <string name="pdf_status_valid">REGOLARE</string>
+    <string name="pdf_payments_title">SPORTTEAM - RENDICONTO QUOTE MENSILI</string>
+    <string name="pdf_payments_subtitle">Mese: %1$s | Incassato: %2$s su %3$s | Da saldare: %4$d</string>
+    <string name="pdf_col_due">Quota</string>
+    <string name="pdf_col_paid">Versato</string>
+    <string name="pdf_col_pay_status">Stato</string>
+    <string name="pdf_col_pay_info">Data e Modalità</string>
+    <string name="pdf_attendance_title">SPORTTEAM - REGISTRO PRESENZE ALLENAMENTO</string>
+    <string name="pdf_attendance_subtitle">Data: %1$s (%2$s) | Luogo: %3$s | Presenti: %4$d/%5$d (%6$d%%)</string>
+    <string name="pdf_col_category">Categoria</string>
+    <string name="pdf_col_att_status">Presenza</string>
+    <string name="pdf_col_notes">Note</string>
+    <string name="pdf_generated_on">Generato il %1$s · Pagina %2$d/%3$d</string>
+    <string name="pdf_footer">SportTeam - Gestione Atletica Giovanile | Documento ad uso interno</string>
+    <string name="pdf_share_chooser">Condividi Report PDF con...</string>
+    <string name="pdf_share_text">In allegato il report PDF SportTeam: %1$s</string>
+    <string name="pdf_report_athletes_name">Stato Atleti e Certificati Medici</string>
+    <string name="pdf_report_payments_name">Rendiconto Quote %1$s</string>
+    <string name="pdf_report_attendance_name">Registro Presenze %1$s</string>
+
+    <!-- Contact Errors -->
+    <string name="err_invalid_phone">Numero di telefono non valido</string>
+    <string name="err_no_whatsapp_phone">Numero di telefono non specificato</string>
+    <string name="err_no_whatsapp_app">Impossibile aprire WhatsApp</string>
+    <string name="err_invalid_email">Indirizzo email non valido</string>
+    <string name="err_no_email_app">Nessuna app email trovata</string>
+
+    <!-- Segreteria & Importazione CSV -->
+    <string name="btn_import_csv">Importa CSV</string>
+    <string name="section_additional_notes">Note aggiuntive e dettagli opzionali</string>
+    <string name="csv_dialog_title">Importazione Rapida da CSV</string>
+    <string name="csv_dialog_subtitle">Formato aperto UTF-8 (.csv) · Nessun formato proprietario</string>
+    <string name="csv_format_hint">Seleziona un file .csv standard separato da virgola (,) o punto e virgola (;) esportato da LibreOffice Calc, Google Fogli o editor di testo. Scarica il modello per vedere le colonne supportate.</string>
+    <string name="btn_pick_csv">Scegli File .csv</string>
+    <string name="btn_csv_template">Modello CSV</string>
+    <string name="csv_preview_summary">Pronti per l\'importazione: %1$d atleti</string>
+    <string name="csv_skipped_rows">%1$d righe incomplete ignorate</string>
+    <string name="csv_skip_duplicates">Salta gli atleti già presenti in rubrica</string>
+    <string name="btn_import_count">Importa (%1$d)</string>
+    <string name="csv_no_rows_found">Nessun atleta valido trovato nel file CSV</string>
+    <string name="csv_read_error">Errore nella lettura del CSV: %1$s</string>
+    <string name="csv_import_done">Importati %1$d atleti con successo!</string>
+    <string name="csv_import_done_with_skip">Importati %1$d atleti (%2$d duplicati saltati).</string>
+    <string name="csv_template_subject">Modello CSV Elenco SportTeam</string>
+    <string name="csv_template_text">Modello CSV aperto UTF-8 per l\'importazione rapida in SportTeam.</string>
+    <string name="csv_template_chooser">Salva o condividi modello CSV tramite...</string>
+</resources>
