@@ -100,7 +100,6 @@ fun AthleteDetailDialog(
     var email by remember { mutableStateOf(athlete?.email ?: "") }
     var birthDate by remember { mutableStateOf(athlete?.birthDate ?: "") }
     var category by remember { mutableStateOf(athlete?.category ?: "U12") }
-    var role by remember { mutableStateOf(athlete?.role ?: "") }
     var membershipNumber by remember { mutableStateOf(athlete?.membershipNumber ?: "") }
     var parentName by remember { mutableStateOf(athlete?.parentName ?: "") }
     var parentPhone by remember { mutableStateOf(athlete?.parentPhone ?: "") }
@@ -116,7 +115,7 @@ fun AthleteDetailDialog(
     var showFullPhotoDialog by remember { mutableStateOf(false) }
     var showExtraNotesSection by remember {
         mutableStateOf(
-            !athlete?.notes.isNullOrBlank() || !athlete?.role.isNullOrBlank() || !athlete?.phone.isNullOrBlank()
+            !athlete?.notes.isNullOrBlank() || !athlete?.phone.isNullOrBlank()
         )
     }
 
@@ -410,26 +409,14 @@ fun AthleteDetailDialog(
                                 minLines = 1,
                                 maxLines = 3
                             )
-                            Row(
+                            OutlinedTextField(
+                                value = phone,
+                                onValueChange = { phone = it },
+                                label = { Text(stringResource(R.string.field_phone)) },
                                 modifier = Modifier.fillMaxWidth(),
-                                horizontalArrangement = Arrangement.spacedBy(8.dp)
-                            ) {
-                                OutlinedTextField(
-                                    value = phone,
-                                    onValueChange = { phone = it },
-                                    label = { Text(stringResource(R.string.field_phone)) },
-                                    modifier = Modifier.weight(1f),
-                                    singleLine = true,
-                                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Phone)
-                                )
-                                OutlinedTextField(
-                                    value = role,
-                                    onValueChange = { role = it },
-                                    label = { Text(stringResource(R.string.field_specialty)) },
-                                    modifier = Modifier.weight(1f),
-                                    singleLine = true
-                                )
-                            }
+                                singleLine = true,
+                                keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Phone)
+                            )
                         }
                     } else {
                         // TAB 1: MEDICAL CERTIFICATE
@@ -697,7 +684,7 @@ fun AthleteDetailDialog(
                                     email = email.trim(),
                                     birthDate = birthDate.trim(),
                                     category = category.trim().ifBlank { "U12" },
-                                    role = role.trim(),
+                                    role = "",
                                     membershipNumber = membershipNumber.trim(),
                                     parentName = parentName.trim(),
                                     parentPhone = parentPhone.trim(),

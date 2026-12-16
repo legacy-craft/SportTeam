@@ -15,7 +15,6 @@ class ExampleUnitTest {
             firstName = "Mario",
             lastName = "Rossi",
             category = "Ragazzi",
-            role = "60m / Long Jump",
             membershipNumber = "FIDAL-2025-101",
             monthlyFee = 35.0
         )

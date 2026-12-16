@@ -586,7 +586,7 @@ fun AttendanceAthleteRow(
                         fontWeight = FontWeight.Bold
                     )
                     Text(
-                        text = "${athlete.category} ${if (athlete.role.isNotBlank()) "• ${athlete.role}" else ""}",
+                        text = athlete.category,
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )

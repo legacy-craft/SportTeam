@@ -60,7 +60,7 @@ object PdfReportGenerator {
         val colX = floatArrayOf(MARGIN, 170f, 275f, 380f, 475f)
         val colTitles = arrayOf(
             context.getString(R.string.pdf_col_athlete),
-            context.getString(R.string.pdf_col_cat_spec),
+            context.getString(R.string.pdf_col_category),
             context.getString(R.string.pdf_col_contact),
             context.getString(R.string.pdf_col_expiry),
             context.getString(R.string.pdf_col_status)
@@ -116,12 +116,11 @@ object PdfReportGenerator {
                 }
 
                 val phoneDisplay = athlete.parentPhone.ifBlank { athlete.phone }.ifBlank { "-" }
-                val catRole = "${athlete.category} ${if (athlete.role.isNotBlank()) "(${athlete.role})" else ""}".trim()
                 val fullNameOrdered = "${athlete.lastName} ${athlete.firstName}".trim()
 
                 val rowData = arrayOf(
                     fullNameOrdered,
-                    catRole,
+                    athlete.category,
                     phoneDisplay,
                     certExpiryStr,
                     statusStr
