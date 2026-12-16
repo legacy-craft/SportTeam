@@ -28,7 +28,7 @@ An offline-first Android application built with Kotlin and Jetpack Compose for m
 
 This repository includes `.github/workflows/build-apk.yml`, which automatically runs on pushes/PRs to `main`/`master` and on version tags (`v*`):
 - Generates a temporary `debug.keystore`, runs unit tests, builds `app-debug.apk`, and uploads it as a downloadable workflow artifact.
-- When pushing a `v*` tag or publishing a GitHub Release, it also attaches the APK directly to the Release page. To build a signed **Release APK** (`app-release.apk`) automatically on version tags, add these 3 repository secrets in **Settings → Secrets and variables → Actions**:
+- When pushing a `v*` tag or publishing a GitHub Release, it builds a **Release APK** (`SportTeam-<tag>.apk`) and attaches it directly to the Release page. If no signing secrets are set, CI generates an ad-hoc release keystore automatically (export a `.json` backup inside the app before uninstalling/reinstalling newer versions). For consistent in-place updates, optionally configure these 3 repository secrets in **Settings → Secrets and variables → Actions**:
   - `KEYSTORE_BASE64`: Base64-encoded `.jks` keystore file (key alias `upload`)
   - `STORE_PASSWORD`: Keystore password
   - `KEY_PASSWORD`: Key password
