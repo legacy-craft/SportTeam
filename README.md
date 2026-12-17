@@ -1,5 +1,9 @@
 # SportTeam
 
+![License](https://img.shields.io/badge/License-GPLv3-blue.svg)
+![Platform](https://img.shields.io/badge/Platform-Android%207.0%2B-green.svg)
+![Development](https://img.shields.io/badge/Development-AI--Assisted-lightgrey.svg)
+
 An offline-first Android application built with Kotlin and Jetpack Compose for managing youth **track & field (athletics)** groups (~50+ athletes) in a simple, informal way.
 
 ## Features
