@@ -6,6 +6,12 @@
 
 An offline-first Android application built with Kotlin and Jetpack Compose for managing youth **track & field (athletics)** groups (~50+ athletes) in a simple, informal way.
 
+## Screenshot
+
+<p align="center">
+  <img src="docs/screenshots/dashboard.png" alt="SportTeam Dashboard" width="320" />
+</p>
+
 ## Features
 
 - **Parent Liaison & Athlete Roster**: Designed for club administrators handling parent communications — prioritize guardian name, phone/WhatsApp, email, home address, federation card ID, age group, active status, and subtle collapsible notes.
